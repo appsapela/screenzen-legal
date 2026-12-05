@@ -1,10 +1,10 @@
 # ScreenZen Privacy Policy
 
-_Last updated: 5 December 2026_
+_Last updated: 5 December 2026 (ads added)_
 
 ScreenZen is a digital wellbeing app that helps you understand and limit your screen time. This policy explains what information ScreenZen uses and what it does with it.
 
-**Short version: your app names and screen time stay on your phone.** ScreenZen has no account system and no servers of its own. If you allow it, ScreenZen sends anonymous usage statistics and crash reports to the services named below. These never include your apps, your screen time or anything you typed. ScreenZen does not sell your data.
+**Short version: your app names and screen time stay on your phone.** ScreenZen has no account system and no servers of its own. If you allow it, ScreenZen sends anonymous usage statistics and crash reports to the services named below. The free version shows a few ads from Google. Neither the statistics, the crash reports nor the ads are ever given your apps, your screen time or anything you typed. ScreenZen does not sell your data for money.
 
 ## What ScreenZen uses
 
@@ -34,7 +34,8 @@ Your limits, schedules, daily goal, focus history, streaks and the optional name
 | Foreground service | To keep your limits running in the background while you use other apps. |
 | Notifications | To show the ongoing "ScreenZen is on" notification while limits are active. |
 | Run at startup | To turn your limits back on after the phone restarts. |
-| Internet and network state | To handle purchases, and to send usage statistics and crash reports if you allow them. |
+| Internet and network state | To handle purchases, to load ads in the free version, and to send usage statistics and crash reports if you allow them. |
+| Wake lock | Used by the focus alarm and by Google's ads library. |
 | Media playback service | To keep the optional focus sound playing while your screen is off. |
 
 You can withdraw any permission at any time in Android Settings. The focus timer keeps working, but screen time and limits will stop.
@@ -46,6 +47,17 @@ Payments are taken by Apple (App Store) or Google (Google Play). ScreenZen never
 To unlock, check and restore Pro, ScreenZen uses RevenueCat (https://www.revenuecat.com/privacy). RevenueCat receives what you bought and when, the store's record of the purchase, a random identifier for this install, your phone model, system version, app version, language, currency and country. It is not given your name, email address, app names or screen time, and it is not used for advertising.
 
 This is needed to provide what you buy, so the switches for usage statistics and crash reports do not turn it off. Where the law asks for a legal basis, it is the contract with you.
+
+## Ads (free version)
+
+The free version shows ads from Google AdMob. ScreenZen Pro has no ads.
+
+- **Where:** at the end of the Insights screen, a small banner at the end of the Me screen, and a rewarded ad that you can choose to watch to unlock one extra focus sound or one extra app limit for 24 hours. There are no ads in a new user's first 3 days, during a focus session, on the pause, time's-up or block screens, during setup, on the purchase screen, over other apps or in notifications.
+- **Not personalised:** ScreenZen asks only for non-personalised ads, does not use the advertising identifier on Android, and does not ask to track you on iPhone. Ads are limited to Google's "G" (general audiences) rating.
+- **What Google receives:** your internet address (from which it can work out an approximate location), details of your phone, system and app, identifiers for the app or install (such as Android's app set ID or the identifier Apple gives an app's developer), which ads you saw and how you used them, and diagnostics such as crashes and performance of the ads library. Google uses this to show and measure ads, to prevent fraud and to improve its service. It is never given your app names, screen time, limits or anything you typed.
+- **Your choice:** in the European Economic Area, the United Kingdom and Switzerland, Google's consent form asks you before ads are loaded. You can change your answer in **Me > Privacy and data > Ad privacy choices**. The switches for usage statistics and crash reports do not turn ads off.
+
+How Google uses this data: https://policies.google.com/technologies/partner-sites and https://policies.google.com/privacy.
 
 ## Usage statistics and crash reports
 
@@ -63,7 +75,7 @@ This is needed to provide what you buy, so the switches for usage statistics and
 Google Analytics also records some events of its own, such as first open, session start and app update.
 
 ### What is never sent
-Names or package names of your apps, screen time or usage minutes, which apps you limit, tag, group, preset or schedule names, your name, your PIN, and what is on your screen. ScreenZen does not record your screen, does not use advertising identifiers and does not track you across other apps or websites.
+Names or package names of your apps, screen time or usage minutes, which apps you limit, tag, group, preset or schedule names, your name, your PIN, and what is on your screen. ScreenZen does not record your screen, does not use the advertising identifier and does not ask to track you across other apps or websites.
 
 ### Your choice
 - In the European Union, the rest of the European Economic Area, the United Kingdom and Switzerland, nothing is sent until you agree.
@@ -74,7 +86,8 @@ Where the law asks for a legal basis, we rely on your consent in the regions abo
 
 ## What ScreenZen does not do
 
-- ScreenZen does not show ads and does not sell your data.
+- ScreenZen does not show personalised ads and does not sell your data for money.
+- ScreenZen Pro shows no ads.
 - ScreenZen does not read the content of other apps, your messages, photos or what you type in other apps.
 
 ## Deleting your data

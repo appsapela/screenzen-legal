@@ -19,6 +19,10 @@ ScreenZen is a digital wellbeing tool that shows screen time and applies limits,
 - Use **Restore purchases** in the app after reinstalling or changing phone, signed in to the same store account. Purchases do not move between Apple and Google.
 - When Pro ends, nothing you made is deleted. Free limits apply again and the rest is saved but not running.
 
+## Ads in the free version
+
+The free version shows ads from Google AdMob; Pro shows none. Ads come from advertisers, not from us. Watching a rewarded ad is your choice and unlocks the item named before you watch, for 24 hours. It has no money value, depends on an ad being available, and never gives extra time in a blocked app.
+
 ## Fair use
 
 Do not copy, resell or interfere with the app or its services, except where the law allows it.
