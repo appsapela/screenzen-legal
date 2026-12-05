@@ -1,0 +1,94 @@
+# ScreenZen Privacy Policy
+
+_Last updated: 5 December 2026_
+
+ScreenZen is a digital wellbeing app that helps you understand and limit your screen time. This policy explains what information ScreenZen uses and what it does with it.
+
+**Short version: your app names and screen time stay on your phone.** ScreenZen has no account system and no servers of its own. If you allow it, ScreenZen sends anonymous usage statistics and crash reports to the services named below. These never include your apps, your screen time or anything you typed. ScreenZen does not sell your data.
+
+## What ScreenZen uses
+
+### App usage information (Android: Usage Access)
+With your permission, ScreenZen reads which apps you open, when, and for how long. ScreenZen uses this only to:
+
+- show your screen time, most used apps and trends;
+- apply the daily limits, Mindful Pauses, schedules and focus sessions that you set.
+
+This information is processed and stored only on your device. It is never part of usage statistics or crash reports.
+
+### List of installed apps
+ScreenZen reads the names and icons of apps that appear in your launcher so that you can choose which apps to limit. This list stays on your device.
+
+### Screen Time (iPhone)
+On iPhone, ScreenZen uses Apple's Screen Time framework. Apple does not give ScreenZen the names of the apps you choose or your raw usage. Usage reports are drawn by Apple inside a protected view, and the data never reaches ScreenZen's code or leaves your device.
+
+### Your settings
+Your limits, schedules, daily goal, focus history, streaks and the optional name you enter are saved in the app's local storage on your device.
+
+## Permissions (Android)
+
+| Permission | Why ScreenZen needs it |
+|---|---|
+| Usage access | To measure screen time and know which app is open, so limits can work. |
+| Display over other apps | To show the Mindful Pause, Time's Up and focus screens over an app you limited. |
+| Foreground service | To keep your limits running in the background while you use other apps. |
+| Notifications | To show the ongoing "ScreenZen is on" notification while limits are active. |
+| Run at startup | To turn your limits back on after the phone restarts. |
+| Internet and network state | To handle purchases, and to send usage statistics and crash reports if you allow them. |
+| Media playback service | To keep the optional focus sound playing while your screen is off. |
+
+You can withdraw any permission at any time in Android Settings. The focus timer keeps working, but screen time and limits will stop.
+
+## Purchases (ScreenZen Pro)
+
+Payments are taken by Apple (App Store) or Google (Google Play). ScreenZen never sees your card or bank details.
+
+To unlock, check and restore Pro, ScreenZen uses RevenueCat (https://www.revenuecat.com/privacy). RevenueCat receives what you bought and when, the store's record of the purchase, a random identifier for this install, your phone model, system version, app version, language, currency and country. It is not given your name, email address, app names or screen time, and it is not used for advertising.
+
+This is needed to provide what you buy, so the switches for usage statistics and crash reports do not turn it off. Where the law asks for a legal basis, it is the contract with you.
+
+## Usage statistics and crash reports
+
+| Service | What it is for | Their privacy policy |
+|---|---|---|
+| PostHog | Which ScreenZen features are used | https://posthog.com/privacy |
+| Google Analytics for Firebase | Which ScreenZen features are used, and where installs come from | https://firebase.google.com/support/privacy |
+| Sentry | Crashes and errors | https://sentry.io/privacy/ |
+
+### What is sent
+- **Usage statistics:** events from a fixed list, such as "app opened", "onboarding step seen", "permission turned on", "limit created", "focus session finished", "Pro screen seen" or "purchase completed", with a few fixed details such as the kind of limit (daily limit or pause), the focus mode or the plan (monthly, yearly or lifetime).
+- **Crash reports:** the error, the place in ScreenZen's code where it happened, and the phone's state needed to understand it, such as battery, free memory and storage, network type and which permissions ScreenZen has been given. Package names and the names you or your phone use for apps are removed from error messages before they are sent.
+- **With both:** phone model, system version, ScreenZen version, language, time zone, rough location (country or city, worked out from your internet address) and a random identifier for this install.
+
+Google Analytics also records some events of its own, such as first open, session start and app update.
+
+### What is never sent
+Names or package names of your apps, screen time or usage minutes, which apps you limit, tag, group, preset or schedule names, your name, your PIN, and what is on your screen. ScreenZen does not record your screen, does not use advertising identifiers and does not track you across other apps or websites.
+
+### Your choice
+- In the European Union, the rest of the European Economic Area, the United Kingdom and Switzerland, nothing is sent until you agree.
+- Elsewhere, sharing is on until you turn it off. ScreenZen tells you this when you first open it.
+- You can turn usage statistics and crash reports on or off separately at any time in **Me > Privacy and data**. Turning statistics off also discards the random identifier used for them.
+
+Where the law asks for a legal basis, we rely on your consent in the regions above and on our interest in keeping the app working and improving it elsewhere. PostHog and Sentry data is stored in the United States, as is RevenueCat's. Google may process data there and in other countries.
+
+## What ScreenZen does not do
+
+- ScreenZen does not show ads and does not sell your data.
+- ScreenZen does not read the content of other apps, your messages, photos or what you type in other apps.
+
+## Deleting your data
+
+The data on your phone is deleted when you uninstall ScreenZen. You can also clear it in Android Settings > Apps > ScreenZen > Storage > Clear storage. Statistics and crash reports already sent are not linked to your name; they are deleted after the service's retention period. Purchase records are kept as long as needed to provide Pro and to meet accounting rules. To ask for earlier deletion, write to the address below.
+
+## Children
+
+ScreenZen is not directed at children under 13 and does not knowingly collect information from them.
+
+## Changes
+
+If this policy changes, the new version will be published at this address with a new "Last updated" date.
+
+## Contact
+
+Questions about this policy: **appsapela@gmail.com**
